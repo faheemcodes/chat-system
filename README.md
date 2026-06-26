@@ -1,24 +1,25 @@
-# FYP Management System - Team Chat
+# Real-Time Chat System
 
-A real-time, professional team chat application designed as a core module for a Final Year Project (FYP) Management System. It enables teams to coordinate, share updates, and communicate in a seamless workspace environment.
+A modern, real-time chat application where users can seamlessly engage and communicate. The platform uses Google Authentication for quick onboarding and provides unique IDs for each user, allowing people to connect by searching for others via their unique ID or email address.
 
 ## Current Progress & Features
 
-Currently, the project is under active development and we have successfully implemented the following foundational features:
+The project is currently in its foundational stage with the following core features implemented:
 
-* **Real-time Database Integration:** Integrated Firebase Firestore for robust, real-time message streaming (`onSnapshot`) and writing (`addDoc`).
-* **Authentication Setup:** Google Sign-in has been fully integrated using Firebase Auth. The app dynamically protects the workspace, enforcing a login gateway for unauthorized users.
+* **Google Authentication:** Secure and quick login process using Firebase Auth.
+* **Real-time Database:** Integrated Firebase Firestore for robust, instant message streaming (`onSnapshot`) and writing (`addDoc`).
 * **Modern UI Architecture:** 
-  * Rebuilt the entire presentation layer with a sleek, minimalist, and tech-inspired design.
-  * Message bubbles are styled contextually to distinguish between the current logged-in user and other team members.
-  * Auto-scrolling ensures users always see the latest messages instantly.
-* **Responsive Layout:** Centralized card-based chat container ensuring focus and readability on all screen sizes.
+  * A sleek, minimalist design built with custom React components.
+  * Contextual message bubbles distinguishing between the logged-in user and others.
+  * Auto-scrolling to keep the newest messages in view.
+
+## Planned Updates
+As we continue building out the system, upcoming features will include:
+* **User ID Assignment:** Assigning a main, unique ID to each authenticated user.
+* **Search & Connect:** Functionality to search for other users by their unique ID or email address.
+* **Direct Messaging:** Creating private chat rooms between users to message each other easily.
 
 ## Tech Stack
 * React 18
 * Vite
 * Firebase (Firestore & Auth)
-* Custom Styled Components
-
-## Next Steps
-We are continuing to build out this system. Upcoming features may include richer text capabilities, direct messaging, and integration with broader project management tools.
